@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA | AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-icon">N</div>
+            <span>nova<span class="accent">.</span></span>
+            </div>
+
+        <button class="new-chat" id="newChat">
+            <span>＋</span> New conversation
+        </button>
+
+        <div class="sidebar-label">WORKSPACE</div>
+        <div class="history" id="history">
+            <div class="history-item active">◈ &nbsp; New conversation</div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">AI</div>
+                <div>
+                    <strong>Personal workspace</strong>
+                    <small>Groq powered assistant</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <div class="model-name">
+                <span class="status-dot"></span>
+                AI Assistant
+            </div>
+            <div class="top-right">GROQ API</div>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">✳</div>
+                <div class="eyebrow">YOUR AI WORKSPACE</div>
+                <h1>Think. Ask.<br><span>Move forward.</span></h1>
+                <p>I'm here to help you explore ideas, solve problems and get things done.</p>
+
+                <div class="suggestions">
+                    <button class="suggestion" data-prompt="Explain Python functions with examples">
+                        <span>⌘</span>
+                        <div>
+                            <strong>Learn something</strong>
+                            <small>Explain a technical concept</small>
+                        </div>
+                    </button>
+
+                    <button class="suggestion" data-prompt="Help me brainstorm a creative project idea">
+                        <span>✳</span>
+                        <div>
+                            <strong>Brainstorm ideas</strong>
+                            <small>Explore something new</small>
+                        </div>
+                    </button>
+
+                    <button class="suggestion" data-prompt="Help me debug a Python error">
+                        <span>⌁</span>
+                        <div>
+                            <strong>Write or debug code</strong>
+                            <small>Work through a problem</small>
+                        </div>
+                    </button>
+
+                    <button class="suggestion" data-prompt="Help me create a study plan">
+                        <span>◷</span>
+                        <div>
+                            <strong>Plan your work</strong>
+                            <small>Organize your next steps</small>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="messages" id="messages"></div>
+
+        </section>
+
+        <footer class="composer-section">
+            <form id="chatForm" class="composer">
+                <textarea
+                    id="messageInput"
+                    placeholder="Message your AI assistant..."
+                    rows="1"
+                    required
+                ></textarea>
+
+                <button type="submit" id="sendBtn" aria-label="Send message">
+                    ↑
+                </button>
+            </form>
+
+            <div class="composer-footer">
+                <span>Powered by Groq</span>
+                <span>AI can make mistakes. Verify important information.</span>
+            </div>
+        </footer>
+
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
