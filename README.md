@@ -1,12 +1,12 @@
 # NOVA — AI Chatbot
 
-A lightweight AI chatbot built with Flask and Groq, featuring a responsive web interface, conversation context, automated testing, and Docker containerization.
+A lightweight AI chatbot built with Flask and Groq, featuring a responsive web interface, conversation context, and automated testing.
 
 ## Overview
 
 NOVA is a web-based AI assistant that connects a Flask backend to Groq's language model API. Users can interact with the assistant through a browser-based chat interface.
 
-The project is also a learning environment for backend development, testing, Docker, and CI/CD practices.
+The project is also a learning environment for backend development, software testing, and CI/CD practices.
 
 ## Tech Stack
 
@@ -18,7 +18,6 @@ The project is also a learning environment for backend development, testing, Doc
 | HTML, CSS, JavaScript | Frontend |
 | python-dotenv | Environment configuration |
 | Pytest | Automated testing |
-| Docker | Application containerization |
 | Git & GitHub | Version control |
 | GitHub Actions | CI/CD automation |
 
@@ -30,16 +29,11 @@ The project is also a learning environment for backend development, testing, Doc
 - Backend request validation.
 - Error handling for API failures.
 - Automated backend tests with Pytest.
-- Docker-based application packaging.
 
 ## Project Structure
 
 ```text
 chatbot/
-│
-├── .github/
-│   └── workflows/
-│       └── ci.yml
 │
 ├── static/
 │   ├── script.js
@@ -48,13 +42,9 @@ chatbot/
 ├── templates/
 │   └── index.html
 │
-├── tests/
-│   └── test_app.py
-│
 ├── app.py
+├── test_app.py
 ├── requirements.txt
-├── Dockerfile
-├── .dockerignore
 ├── .gitignore
 ├── .env.example
 └── README.md
@@ -104,7 +94,7 @@ Never commit your actual `.env` file or API credentials.
 python app.py
 ```
 
-Open http://127.0.0.1:5000 in your browser.
+Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser.
 
 ## Testing
 
@@ -118,39 +108,17 @@ pytest -v
 
 Tests help verify backend functionality, request validation, and error handling.
 
-## Docker
-
-Build the Docker image:
-
-```bash
-docker build -t nova-chatbot .
-```
-
-Run the container:
-
-```bash
-docker run -d \
-  -p 5000:5000 \
-  --env-file .env \
-  --name nova \
-  nova-chatbot
-```
-
-Open http://localhost:5000.
-
 ## CI/CD
 
-The project is being developed with a GitHub Actions CI/CD workflow.
+GitHub Actions will be used to automate the testing workflow.
 
-The intended pipeline is:
+The planned pipeline:
 
 1. Developer pushes code to GitHub.
 2. GitHub Actions starts automatically.
 3. Python dependencies are installed.
 4. Pytest executes automated tests.
 5. The workflow reports whether the changes pass or fail.
-
-Future improvements include automated Docker image builds and deployment.
 
 ## Learning Objectives
 
@@ -160,7 +128,6 @@ This project is being used to practice:
 - REST API communication.
 - Environment variable management.
 - Automated testing with Pytest.
-- Docker images and containers.
 - Git and GitHub workflows.
 - Continuous Integration and Continuous Deployment.
 
