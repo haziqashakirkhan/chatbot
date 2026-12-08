@@ -142,3 +142,4 @@ The application, backend integration, and initial testing setup are being develo
 Haziqa Shakir Khan
 
 [GitHub](https://github.com/haziqashakirkhan)
+[insta](haziqa_khan.py)
